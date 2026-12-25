@@ -1,5 +1,5 @@
 # 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
-FROM oven/bun:1.4.5
+FROM oven/bun:1.5.0
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends curl ca-certificates \
